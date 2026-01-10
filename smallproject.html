@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>first small project</title>
+	<style>
+		
+*{
+	padding: 0px;
+	margin: 0px;
+}
+
+
+
+.navbar{
+	display: flex;
+	justify-content:space-around;
+	background: darkblue;
+	padding: 20px 0px;
+
+}
+.navbar div h2{
+	font-size: 34px;
+	color:#ffffff;
+	text-transform: uppercase;
+	text-shadow: 2px 2px red;
+	animation-name: lydia;
+	animation-duration: 3s;
+	animation-iteration-count: infinite;
+}
+
+@keyframes lydia{
+
+10%{
+	color: red;
+}
+50%{
+	color: white;
+}
+80%{
+	color: #ff6a00;
+}
+
+
+}
+
+.navbar-list{
+display: flex;
+}
+
+.navbar div li{
+	list-style-type: none;
+	margin-left: 40px;
+}
+.navbar div li a {
+	color:white;
+	text-decoration: none;
+	font-size: 24px;
+	text-transform: capitalize;
+
+}
+
+
+	</style>
+</head>
+<body>
+
+<!-- this is the navbar -->
+<nav class="navbar">
+
+<div>
+	<h2>Codin<span style="font-size: 36px; color:green;">g</span>Sudan</h2>
+</div>
+
+
+<div class="navbar-list">
+	<li><a href="#">home</a></li>
+	<li><a href="#">gallery</a></li>
+	<li><a href="#">contact</a></li>
+	<li><a href="#">about</a></li>
+	<li><a href="#">visit us</a></li>
+</div>
+
+
+</nav>
+
+
+
+
+
+</body>
+</html>
